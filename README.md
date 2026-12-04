@@ -1,16 +1,19 @@
-## Hi there 👋
+# Aleksandar Aleksić
 
-<!--
-**keymaster75/keymaster75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Manager & Developer | Python, web applications and workflow automation**
 
-Here are some ideas to get you started:
+I work at the intersection of IT operations and software development in an audit environment. I build practical tools for audit workflows, document processing and data analysis, with a focus on clear steps and results people can review.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [Portfolio — projects and approach](https://keymaster75.github.io/aleksandar-aleksic-portfolio/)
+- [ARPy documentation — user guide, features and updates](https://keymaster75.github.io/arpy-documentation/)
+
+## Areas of focus
+
+Python · FastAPI · Vue · SQL · Windows desktop applications · Document and data automation
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/aleksandar-aleksic-sale)
+- [Webprogramer](https://www.webprogramer.in.rs/)
